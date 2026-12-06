@@ -28,50 +28,16 @@ Hey, I'm **Muhammad Abdullah (`@Oblivxor`)** — a Linux user and developer focu
 
 <div align="center">
 
-**Languages**
+**Languages & Scripting**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,rust,ts,js,go,powershell,bash&theme=dark" alt="C, C++, Rust, TypeScript, JavaScript, Go, PowerShell, Bash" />
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,ts,js,go,powershell,bash&theme=dark" />
 
-<br/><br/>
+**Web & Backend**
 
-**Frontend Development**
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,nextjs,nodejs,django,flask&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,nextjs,webgl&theme=dark" alt="HTML5, CSS3, Tailwind CSS, Next.js, WebGL" />
+**Linux & Developer Tools**
 
-<br/><br/>
-
-**Backend Development**
-
-<img src="https://skillicons.dev/icons?i=nodejs,django,flask&theme=dark" alt="Node.js, Django, Flask" />
-
-<br/><br/>
-
-**Desktop & GUI Development**
-
-<img src="https://skillicons.dev/icons?i=gtk,qt,tauri&theme=dark" alt="GTK, Qt, Tauri" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PyQt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt" />
-<img src="https://img.shields.io/badge/PySide-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide" />
-<img src="https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Tkinter" />
-
-<br/><br/>
-
-**Mobile Development**
-
-<img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android SDK" />
-
-<br/><br/>
-
-**Operating System**
-
-<img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" />
-
-<br/><br/>
-
-**Tools & Version Control**
-
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,vim,neovim&theme=dark" alt="Git, GitHub, GitLab, VS Code, Vim, Neovim" />
+<img src="https://skillicons.dev/icons?i=linux,git,github,gitlab,vscode,vim,neovim&theme=dark" />
 
 </div>
