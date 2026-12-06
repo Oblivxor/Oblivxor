@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://vercel.app" width="100%" alt="Muhammad Abdullah (@Oblivxor)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Muhammad+Abdullah&textBg=false&fontSize=70&fontAlign=50&fontAlignY=34&rotate=0&strokeWidth=0&desc=%28%40Oblivxor%29&descSize=30&descAlign=50&descAlignY=51" width="100%" alt="Muhammad Abdullah (@Oblivxor)" />
 
 [![GitHub](https://shields.io)](https://github.com)
 [![ThinkChronicle](https://shields.io)](https://github.com)
