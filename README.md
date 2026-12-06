@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Animated Gradient Wave Banner -->
 <img src="https://vercel.app" width="100%" alt="Muhammad Abdullah (@Oblivxor)" />
 
 [![GitHub](https://shields.io)](https://github.com)
@@ -26,12 +25,10 @@ Hey, I'm **Muhammad Abdullah (`@Oblivxor`)** — a Linux user and developer focu
 
 <div align="center">
 
-<!-- Languages -->
 <img src="https://skillicons.dev" alt="Languages" />
 
 <br/>
 
-<!-- OS, Shell & Tools -->
 <img src="https://skillicons.dev" alt="Tools & Environment" />
 
 </div>
